@@ -26,7 +26,7 @@
       </ul>
     </td>
     <td>
-      <img src="./assets/avatar.png" width="260" alt="Suryansh Singh Cartoon Portrait" />
+      <img src="./assets/avatar.png" width="260" alt="Portrait" />
     </td>
   </tr>
 </table>
@@ -34,56 +34,72 @@
 ---
 
 <h3 align="center">Tech Stack & Tools</h3>
-<img src="./assets/stack.png" width="420" alt="Suryansh Singh Tech Stack Illustration" />
-<div align="center">
-  <p>    
-    <b>Backend & Languages</b><br/>
-    <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-    <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-    <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
-  </p>
-  <p>
-    <b>Frontend & Web Design</b><br/>
-    <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-    <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-    <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-    <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-    <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router" />
-  </p>
-  <p>
-    <b>Data & Libraries</b><br/>
-    <img src="https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white" alt="React Query" />
-    <img src="https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white" alt="Hook Form" />
-    <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-    <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-    <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" alt="Matplotlib" />
-  </p>
-  <p>
-    <b>Tools & Deployment</b><br/>
-    <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-    <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-    <img src="https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7" alt="Netlify" />
-    <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
-  </p>
-</div>
+<table align="center">
+  <tr>
+    <td>
+      <img src="./assets/stack.png" width="420" alt="Illustration" />
+    </td>
+    <td>
+      <div align="center">
+        <p>    
+          <b>Backend & Languages</b><br/>
+          <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+          <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+          <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+          <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
+        </p>
+        <p>
+          <b>Frontend & Web Design</b><br/>
+          <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+          <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+          <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React" />
+          <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
+          <img src="https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+          <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router" />
+        </p>
+        <p>
+          <b>Data & Libraries</b><br/>
+          <img src="https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white" alt="React Query" />
+          <img src="https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white" alt="Hook Form" />
+          <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+          <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+          <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" alt="Matplotlib" />
+        </p>
+        <p>
+          <b>Tools & Deployment</b><br/>
+          <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+          <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+          <img src="https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+          <img src="https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7" alt="Netlify" />
+          <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" alt="Canva" />
+        </p>
+      <td>
+    </div>
+  <tr>
+</table>
+
 
 ---
 
 <h2 align="center">LeetCode Stats</h2>
-
-<div align="center">
-  <a href="https://leetcode.com/u/suryanshsingh07/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/suryanshsingh07?theme=dark&amp;font=Fira%20Code&amp;ext=activity" />
-      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/suryanshsingh07?theme=light&amp;font=Fira%20Code&amp;ext=activity" />
-      <img src="https://leetcard.jacoblin.cool/suryanshsingh07?theme=light&amp;font=Fira%20Code&amp;ext=activity" alt="LeetCode Stats and Activity Heatmap" />
-    </picture>
-    <img src="./assets/suryansh-coding.png" width="420" alt="Suryansh Singh Coding at Multi-Monitor Desk" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td>
+      <div align="center">
+        <a href="https://leetcode.com/u/suryanshsingh07/">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/suryanshsingh07?theme=dark&amp;font=Fira%20Code&amp;ext=activity" />
+            <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/suryanshsingh07?theme=light&amp;font=Fira%20Code&amp;ext=activity" />
+            <img src="https://leetcard.jacoblin.cool/suryanshsingh07?theme=light&amp;font=Fira%20Code&amp;ext=activity" alt="LeetCode Stats and Activity Heatmap" />
+          </picture>
+        </a>
+      </div>
+    </td>
+    <td>
+      <img src="./assets/laptop.png" width="420" alt="Multi-Monitor Desk" />
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -151,28 +167,33 @@
 
 ---
 
-<h3 align="center">GitHub Badges</h3>
-<div align="center">
-    <img src="https://img.shields.io/badge/Pull_Shark-1F883D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Pull Shark" />
-    <img src="https://img.shields.io/badge/YOLO-D97706?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="YOLO" />
-</div>
-<h3 align="center">Code and Fun</h3>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=750&lines=Coffee+%2B+Code+%3D+Perfect+Combo+%E2%98%95;Turning+Ideas+into+Web+Applications+%F0%9F%92%BB;Learning+C%2C+Java+%26+Python+%F0%9F%90%8D;Building+Full-Stack+Projects+🚀;Frontend+is+My+Creative+Zone+🎨" />
-</p>
-<h3 align="center">Quote</h3>
-<p align="center">
-  <i>"We are all of us stars and we deserve to twinkle"</i><br/>
-</p>
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="./assets/coding.png" alt="Coding" />
+    </td>
+    <td width="65%" align="center" valign="middle">
+      <h3 align="center">GitHub Badges</h3>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Pull_Shark-1F883D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Pull Shark" />
+        <img src="https://img.shields.io/badge/YOLO-D97706?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="YOLO" />
+      </p>
+      <h3 align="center">Code and Fun</h3>
+      <p align="center">
+        <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=20&amp;pause=1000&amp;color=0E75B6&amp;center=true&amp;vCenter=true&amp;width=550&amp;lines=Coffee+%2B+Code+%3D+Perfect+Combo+%E2%98%95;Turning+Ideas+into+Web+Applications+%F0%9F%92%BB;Learning+C%2C+Java+%26+Python+%F0%9F%90%8D;Building+Full-Stack+Projects;Frontend+is+My+Creative+Zone" alt="Typing SVG" />
+      </p>
+      <h3 align="center">Quote</h3>
+      <p align="center">
+        <i>"We are all of us stars and we deserve to twinkle"</i>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">Let's Get in Touch</h2>
-
 <div align="center">
   <table>
     <tr>
-      <td width="40%" align="center" valign="middle">
-        <img src="./assets/suryansh-connect.png" width="250" alt="Suryansh Singh Connect Illustration" />
-      </td>
       <td width="60%" align="left" valign="middle">
         <p>Open to discussing web development, collaborations, internships, and tech projects.</p>
         <p>
@@ -186,6 +207,9 @@
           <a href="https://www.facebook.com/share/1BaiL4Lvip/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
         </p>
       </td>
+      <td width="40%" align="center" valign="middle">
+        <img src="./assets/connect.png" width="250" alt="Connect" />
+      </td>
     </tr>
   </table>
 </div>
@@ -198,4 +222,4 @@
 <p align="center">
   <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="150" />
 </p>
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0e75b6,50:1e3a5f,100:0f172a&amp;height=120&amp;section=footer" width="100%" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="Footer" />
